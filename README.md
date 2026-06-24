@@ -2,7 +2,7 @@
 
 > AI-powered travel itinerary generator — plan your perfect trip in seconds
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://YOUR_VERCEL_URL_HERE)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://wanderplan-ai-nine.vercel.app)
 [![React](https://img.shields.io/badge/React-18-blue)](https://react.dev)
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore-orange)](https://firebase.google.com)
 
@@ -42,8 +42,8 @@ real attractions, real restaurants, and a day-by-day plan instantly.
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/rhythmsaha07/wanderplan-ai.git
+cd wanderplan-ai
 ```
 
 ### 2. Install dependencies
@@ -78,4 +78,4 @@ MIT — feel free to use this as a learning reference.
 
 ---
 
-Built by **Your Name** · [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)
+Built by **Rhythm Saha** · [GitHub](https://github.com/rhythmsaha07) 
