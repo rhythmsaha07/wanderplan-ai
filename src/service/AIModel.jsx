@@ -5,34 +5,30 @@ const groq = new Groq({
   dangerouslyAllowBrowser: true,
 });
 
-// This matches the same interface the rest of the app uses:
-// chatSession.sendMessage(prompt) → returns { response: { text() } }
 export const chatSession = {
   sendMessage: async (prompt) => {
     const completion = await groq.chat.completions.create({
       messages: [
         {
           role: 'system',
-          content: 'You are a travel planner. Always respond with valid JSON only. No markdown, no explanation, just pure JSON.',
+          content: 'You are a travel planner. Return valid JSON only. No markdown. No extra text.',
         },
         {
           role: 'user',
           content: prompt,
         },
       ],
-      model: 'llama-3.3-70b-versatile',
+      model: 'openai/gpt-oss-120b',
       temperature: 0.7,
-      max_tokens: 8192,
+      max_tokens: 6000,
       response_format: { type: 'json_object' },
-    });
+    })
 
-    const text = completion.choices[0]?.message?.content || '{}';
-
-    // Return same shape the app expects: result.response.text()
+    const text = completion.choices[0]?.message?.content || '{}'
     return {
       response: {
         text: () => text,
       },
-    };
+    }
   },
-};
+}
